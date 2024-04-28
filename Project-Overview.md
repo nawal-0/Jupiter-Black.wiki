@@ -52,5 +52,5 @@ Sensors used: Accelerometer and Motion Sensor
 ![wireless network](https://github.com/nawal-0/Jupiter-Black/assets/140460160/ff9d9ac1-714c-4324-b7d2-469713829713)
 
 ## Progress
-* (28/9) - Accelerometer is setup. Able to get data from it.
+* (28/4) - Accelerometer is setup. Able to get data from it.
 
