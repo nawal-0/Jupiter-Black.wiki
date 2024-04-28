@@ -48,7 +48,7 @@ Sensors used: Accelerometer and Motion Sensor
 * **Knowledge** - Deriving patterns and Using the trained ML model to classify activities based on the data.
 * **Wisdom** - Taking the classified activity information and displaying it on the PC GUI.
 
-## Communication Protocol
+## Wireless Network Communications
 ![wireless network](https://github.com/nawal-0/Jupiter-Black/assets/140460160/ff9d9ac1-714c-4324-b7d2-469713829713)
 
 ## Equipment Required
