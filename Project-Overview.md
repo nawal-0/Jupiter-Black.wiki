@@ -51,6 +51,10 @@ Sensors used: Accelerometer and Motion Sensor
 ## Communication Protocol
 ![wireless network](https://github.com/nawal-0/Jupiter-Black/assets/140460160/ff9d9ac1-714c-4324-b7d2-469713829713)
 
+## Equipment Required
+* Thingy:52
+* nrf52dk board
+
 ## Progress
 * (28/4) - Accelerometer is setup. Able to get data from it.
 
