@@ -58,4 +58,5 @@ Sensors used: Accelerometer and Motion Sensor
 
 ## Progress
 * (28/4) - Accelerometer is setup. Able to get data from it.
+* (29/4) - Started on the PC website. Currently only shows the homepage with project title.
 
