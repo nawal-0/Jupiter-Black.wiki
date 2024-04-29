@@ -42,6 +42,7 @@ Sensors used: Accelerometer and Motion Sensor
 
 ![sensor integration](https://github.com/nawal-0/Jupiter-Black/assets/140460160/5afe7ba9-d693-49bb-95bb-832d20982f66)
 
+
 ## DIKW Pyramid Abstraction
 * **Data** - Sensor data collected from the Thingy:52 (Accelerometer and Motion Sensor)
 * **Information** - Processing the collected data. Using documentation on the sensors to extract features such as steps, acceleration, orientation, etc.
