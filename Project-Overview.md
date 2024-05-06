@@ -59,4 +59,6 @@ Sensors used: Accelerometer and Motion Sensor
 ## Progress
 * (28/4) - Accelerometer is setup. Able to get data from it.
 * (29/4) - Started on the PC website. Currently only shows the homepage with project title.
+* (5/5) - Machine Learning performance achieved 100% on testing set for both k-NN and logistic regression. Starting to implement on thingy52.
+* (7/5) - Bluetooth communication working with nrf52DK.
 
