@@ -60,6 +60,9 @@ Sensors used: Accelerometer and Motion Sensor
 * (28/4) - Accelerometer is setup. Able to get data from it.
 * (29/4) - Started on the PC website. Currently only shows the homepage with project title.
 * (5/5) - Machine Learning performance achieved 100% on testing set for both k-NN and logistic regression. Starting to implement on thingy52.
-* (7/5) - Bluetooth communication working with nrf52DK. 
+* (7/5) - Bluetooth communication working with nrf52DK. Added activity icons on the website
+* (8/5) - Implemented buttons for starting and stopping the device
 * (10/5) - Speaker function implemented. UUID filter added to make Bluetooth communication easier.
+* (13/5) - Implemented text entry for inputting user's weight
+* (14/5) - Finished setting up JSON parsing. Conducted tests to check that data from node displays on the PC website
 
